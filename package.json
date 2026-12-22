@@ -1,6 +1,6 @@
 {
   "name": "thug2-thps2-level-converter",
-  "version": "1.3.40",
+  "version": "1.3.41",
   "private": true,
   "type": "module",
   "description": "THUG2 THPS2 Level Converter: Tony Hawk's Pro Skater 2 (PC) levels converted to Tony Hawk's Underground 2's formats.",
@@ -29,7 +29,7 @@
     "test": "node --test \"**/*.test.ts\""
   },
   "dependencies": {
-    "thug2-level-converter-core": "git+https://git@github.com/CanuckAussieKev/thug2-level-converter-core.git#8912431e6b07a838038b68110504164c58163950"
+    "thug2-level-converter-core": "git+https://git@github.com/CanuckAussieKev/thug2-level-converter-core.git#8641a8c57c0d11acef048dda2fb2d7993614186a"
   },
   "devDependencies": {
     "@biomejs/biome": "2.5.15",
