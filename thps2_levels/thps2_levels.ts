@@ -1889,7 +1889,7 @@ export function cmdConvert(args: Args): number {
     portedLevels.writeManifest(path.join(out, portedLevels.MANIFEST), manifest);
     print(report.join("\n"));
     print(`wrote ${out} (${manifest.levels.length} levels)`);
-    print(staging.installHint(out));
+    for (const line of staging.finish(out)) print(line);
     return 0;
 }
 
